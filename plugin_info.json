@@ -1,0 +1,48 @@
+{
+  "id": "containers",
+  "name": "Containers",
+  "version": "1.0.2",
+  "author": "Katphi Team",
+  "description": "Identidades aisladas: pestañas con sus propias cookies y sesiones para tener varias cuentas del mismo sitio abiertas a la vez.",
+  "premium": false,
+  "price": 0,
+  "currency": "EUR",
+  "billing_cycle": "free",
+  "trial_days": 0,
+  "category": "network",
+  "tags": [
+    "containers",
+    "contenedores",
+    "privacy",
+    "cookies",
+    "accounts",
+    "identity"
+  ],
+  "features": [
+    "Contenedores con cookies, almacenamiento local y caché separados",
+    "Símbolo y color de cada contenedor en sus pestañas",
+    "Abrir siempre un sitio en su contenedor",
+    "Contenedores temporales que se borran al cerrar la pestaña",
+    "User-Agent propio por contenedor",
+    "Reabrir una pestaña o abrir un enlace en otro contenedor",
+    "Las pestañas vuelven a su contenedor al restaurar la sesión",
+    "Con Katphi Sync: contenedores y sitios asignados en todos tus equipos"
+  ],
+  "requirements": {
+    "min_browser_version": "3.6.1",
+    "dependencies": []
+  },
+  "permissions": [
+    "ui_modification",
+    "tab_management",
+    "file_system"
+  ],
+  "icon": "assets/containers.svg",
+  "homepage": "https://katphi.com",
+  "repository": "https://github.com/Viktoriusw/plugin-katphi-containers",
+  "changelog": {
+    "1.0.1": "Símbolos de contenedor sin emoji (formas geométricas con el color del contenedor); precio en euros",
+    "1.0.0": "Versión inicial"
+  },
+  "min_browser_version": "3.6.1"
+}
