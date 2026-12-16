@@ -1,12 +1,12 @@
 # Containers
 
-Plugin premium para el navegador [Katphi](https://katphi.com).
+Plugin gratuito y de código abierto para el navegador [Katphi](https://katphi.com).
 
 | | |
 |---|---|
 | Identificador | `containers` |
 | Versión | 1.0.2 |
-| Tipo | Premium (7 días de prueba) |
+| Tipo | Gratuito (código abierto, MIT) |
 | Navegador mínimo | 3.6.0 (puntos de extensión de pestañas, `tab_manager.extensions`) |
 
 Identidades aisladas: cada contenedor es un perfil propio de Qt WebEngine, con sus
@@ -73,13 +73,12 @@ pip install "PySide6>=6.8.0" pytest
 python3 -m pytest -q
 ```
 
-Para probarlo en el navegador sin licencia, desde el código fuente: copiar la carpeta en
+Para probarlo en el navegador desde el código fuente: copiar la carpeta en
 `plugins/containers/` y arrancar con `KATPHI_DEV=1 python3 main.py`.
 
 ## Instalación
 
-Desde la tienda de plugins del navegador, con una cuenta de [katphi.com](https://katphi.com)
-y licencia del plugin.
+Gratis desde la tienda de plugins del navegador.
 
 ## Licencia
 

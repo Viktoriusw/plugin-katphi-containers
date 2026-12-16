@@ -6,8 +6,6 @@
   "description": "Identidades aisladas: pestañas con sus propias cookies y sesiones para tener varias cuentas del mismo sitio abiertas a la vez.",
   "premium": false,
   "price": 0,
-  "currency": "EUR",
-  "billing_cycle": "free",
   "trial_days": 0,
   "category": "network",
   "tags": [
